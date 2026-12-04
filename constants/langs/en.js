@@ -72,7 +72,9 @@ export const en = {
         "filterTitle3":"European projects",
         "filterTitle4":"Other",
         "button":"See project",
-        "viewProject": "See project"
+        "viewProject": "See project",
+        "showMore": "Show more",
+        "showLess": "Show less"
         //traducir tags?  cuando estén
     },
     "team": {

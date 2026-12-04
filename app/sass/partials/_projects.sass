@@ -57,9 +57,33 @@ $windowWidth: 100%
         .project_title 
             @apply my-4 hover:underline
         .project_subtitle
-            @apply max-h-28 line-clamp-3
-            // text-overflow: ellipsis
-            font-weight: 400     
+            font-weight: 400
+            &--collapsed
+                @apply max-h-28 line-clamp-3
+            &--expanded
+                max-height: none
+                display: block
+                overflow: visible
+                -webkit-line-clamp: unset
+                -webkit-box-orient: initial
+        .project_description_toggle
+            @apply text-ca_blue-700
+            display: inline-flex
+            align-items: center
+            min-height: 44px
+            padding: 0.25rem 0
+            border: 0
+            background: transparent
+            font-weight: 600
+            text-decoration: underline
+            text-underline-offset: 0.2em
+            cursor: pointer
+            &:hover
+                @apply text-ca_blue-800
+            &:focus-visible
+                outline: 2px solid currentColor
+                outline-offset: 3px
+                border-radius: 2px
     .project_cta
         display: flex
         justify-content: flex-end

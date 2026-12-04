@@ -73,7 +73,9 @@ export const es = {
         "filterTitle3":"Proyectos Europeos",
         "filterTitle4":"Otros",
         "button":"Ver proyecto",
-        "viewProject": "Ver proyecto"
+        "viewProject": "Ver proyecto",
+        "showMore": "Ver más",
+        "showLess": "Ver menos"
     },
     "team": {
         "title": "Equipo",
