@@ -38,6 +38,32 @@ $windowWidth: 100%
         
         &:hover
             @apply bg-ca_blue-800
+
+.project_year_filter
+    @apply text-ca_blue-700
+    display: flex
+    flex-wrap: wrap
+    align-items: center
+    justify-content: center
+    gap: 0.75rem
+    margin-top: 1.5rem
+    font-weight: 600
+    select
+        @apply border-ca_blue-600 bg-white
+        min-height: 44px
+        max-width: 100%
+        padding: 0.5rem 2rem 0.5rem 0.75rem
+        border-width: 1px
+        border-radius: 8px
+        cursor: pointer
+        &:focus-visible
+            outline: 2px solid currentColor
+            outline-offset: 3px
+
+.project_no_results
+    margin-top: 1.5rem
+    text-align: center
+
 .project_card
     @apply bg-ca_blue-200
     border-radius: 8px
