@@ -3,7 +3,7 @@ export const myProjectCards = [
     date: "2025",
     route: "https://endgameproject.github.io/",
     title: "ENDGAME",
-    subtitle: "Escaping New Disinformation through Gamified cross-border Media literacy Education",
+    subtitle: "Proyecto europeo que promueve el pensamiento crítico y una ciudadanía digital responsable entre los jóvenes mediante escape rooms educativas basadas en situaciones reales de consumo de información. Sus juegos abordan la desinformación sobre salud e influencers, los bots y los contenidos generados por IA en redes sociales, y las estafas y la publicidad engañosa. El proyecto también evalúa cómo estas actividades ayudan a desarrollar habilidades de alfabetización mediática.",
     //max 6 tags
     tags: "Desinformación, Escape Rooms, Aprendizaje Activo, Gamificación",
     category: "european",
@@ -11,10 +11,28 @@ export const myProjectCards = [
     date: "2024",
     route: "https://iglue.dit.upm.es/",
     title: "IGLUE",
-    subtitle: "Implementation of Game-based Learning Using Escape rooms",
+    subtitle: "Proyecto europeo que impulsa la creación y adopción de escape rooms educativas en universidades. Desarrolla una metodología para diseñarlas con objetivos pedagógicos y una plataforma virtual para crearlas, realizarlas y compartirlas, conectando a las instituciones participantes en una red europea. También forma al profesorado y valida la solución mediante experiencias piloto; prevé más de 30 escape rooms y la participación de 1.500 estudiantes.",
     //max 6 tags
     tags: "Escape Rooms, Aprendizaje Activo, Gamificación",
     category: "european",
+  },
+  {
+    date: "2026",
+    route: "https://innovacioneducativa.upm.es/proyectos-ie/informacion?anyo=2025-2026&id=1933",
+    title: "Integración de agentes de inteligencia artificial en un sistema de corrección automatizada para la realización de experiencias de aprendizaje basada en retos en cursos de programación",
+    subtitle: "El proyecto integra un agente de inteligencia artificial en AutoCOREctor para analizar los errores de programación y guiar a cada estudiante con ayuda personalizada, fomentando la resolución autónoma de problemas. También explorará la integración con AIQUIZ.",
+    //max 6 tags
+    tags: "Inteligencia Artificial, AutoCOREctor, Programación, Aprendizaje Activo",
+    category: "PIE",
+  },
+  {
+    date: "2026",
+    route: "https://innovacioneducativa.upm.es/proyectos-ie/informacion?anyo=2025-2026&id=1841",
+    title: "Herramienta Inteligente para la Creación, Análisis y Tutoría de Cuestionarios Educativos",
+    subtitle: "El proyecto desarrolla AIQUIZ 2.0 para que el profesorado pueda crear y validar cuestionarios con IA, analizar el aprendizaje y exportar preguntas a Moodle. Para el alumnado incluye un agente conversacional, preguntas adaptativas y elementos de gamificación.",
+    //max 6 tags
+    tags: "Inteligencia Artificial, AIQUIZ, Cuestionarios, Learning Analytics, Gamificación",
+    category: "PIE",
   },
   {
     date: "2025",
