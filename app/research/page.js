@@ -37,9 +37,36 @@ export default function Research() {
     window.scrollTo(0, 0);
   }, []);
 
+  useEffect(() => {
+    const syncFilters = () => {
+      const params = new URLSearchParams(window.location.search);
+      setState((prevState) => ({
+        ...prevState,
+        year: params.get("year") || undefined,
+        type: params.get("type") || undefined,
+      }));
+    };
+
+    syncFilters();
+    window.addEventListener("popstate", syncFilters);
+    return () => window.removeEventListener("popstate", syncFilters);
+  }, []);
+
   const { papers, search, year, type, papersToShow } = state;
   const metadata = getPageMetadata('research', currentLang);
 
+  const updateFilter = (name, value) => {
+    const url = new URL(window.location.href);
+    if (value) {
+      url.searchParams.set(name, value);
+    } else {
+      url.searchParams.delete(name);
+    }
+    if (url.href !== window.location.href) {
+      window.history.pushState(null, "", url);
+    }
+    setState((prevState) => ({ ...prevState, [name]: value }));
+  };
 
   let papersFiltered = papers.filter((paper) => {
     return (
@@ -115,9 +142,9 @@ export default function Research() {
               year={year}
               type={type}
               papers={papers}
-              changeSearch={(search) => setState({ ...state, search: search })}
-              changeYear={(year) => setState({ ...state, year: year })}
-              changeType={(type) => setState({ ...state, type: type })}
+              changeSearch={(search) => setState((prevState) => ({ ...prevState, search }))}
+              changeYear={(year) => updateFilter("year", year)}
+              changeType={(type) => updateFilter("type", type)}
               results={
                 papersFiltered instanceof Array ? papersFiltered.length : 0
               }

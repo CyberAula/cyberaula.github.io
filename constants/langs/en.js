@@ -31,7 +31,7 @@ export const en = {
             "topL":"Introduction of ICTs in on-site, hybrid or online education.",
             "topM":"Use of gamification for teaching purposes",
             "topMsub":"Use of serious games in education",
-            "topR":"Performing of advanced tele-education experiments",
+            "topR":"Artificial Intelligence in Education",
             "bottomL":"Creation of advanced platforms for the introduction of ICTs in education",
             "bottomM":"Research on educational standards",
             "bottomMsub":"SCORM | LOM",
@@ -39,7 +39,7 @@ export const en = {
             
         },
         "goalsTitle": "Our goals",
-        "goalsBody": "The CyberAula group focuses its activities in the application of ICTs(information and communication technology) in education, encouraging e-learning."
+        "goalsBody": "The CyberAula group focuses its activities in the application of ICTs(information and communication technology) in education, encouraging e-learning. It also researches Artificial Intelligence in Education."
     },
     "publications": {
         "title": "Publications",

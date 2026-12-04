@@ -112,7 +112,7 @@ export default function Footer(props) {
         <div className="copyright">
           {" "}
           <ul>
-            <div className="md:mb-4 mb-2">2024 &copy;</div>
+            <div className="md:mb-4 mb-2">2027 &copy;</div>
             <li className="md:mb-4 mb-2">
               <a
                 className="font-normal text-base"

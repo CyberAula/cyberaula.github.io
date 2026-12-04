@@ -32,7 +32,7 @@ export const es = {
             "topL":"Introducción de las TIC en la educación presencial, online o híbrida",
             "topM":"Gamificación y juegos serios",
             "topMsub":"Uso de juegos serios en la educación",
-            "topR":"Realización de experimentos avanzados de teleeducación",
+            "topR":"Inteligencia Artificial en la Educación",
             "bottomL":"Creación de plataformas avanzadas para introducción de las TIC en la enseñanza. ",
             "bottomM":"Investigación sobre estándares en educación",
             "bottomMsub":"SCORM | LOM",
@@ -40,7 +40,7 @@ export const es = {
             
         },
         "goalsTitle": "Objetivos",
-        "goalsBody": "El grupo CyberAula centra su actividad en la aplicación de las TIC (Tecnologías de la Información y de las Comunicaciones) en la educación, fomentando el aprendizaje potenciado por la tecnología."
+        "goalsBody": "El grupo CyberAula centra su actividad en la aplicación de las TIC (Tecnologías de la Información y de las Comunicaciones) en la educación, fomentando el aprendizaje potenciado por la tecnología. También investiga la Inteligencia Artificial en la Educación."
     },
     "publications": {
         "title": "Publicaciones",

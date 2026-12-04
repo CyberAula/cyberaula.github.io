@@ -28,7 +28,7 @@ export default function Filters (props) {
 			</div>
 			<div className="filter">
 				<label className="publicationType" htmlFor="publication">{t('publications.filter.fieldTitle2')}</label>
-				<select id="publication" name="publication" onChange={(e)=>props.changeType(e.target.value === "all" ? undefined: e.target.value)}>
+				<select id="publication" name="publication" value={props.type || "all"} onChange={(e)=>props.changeType(e.target.value === "all" ? undefined: e.target.value)}>
 					<option key={"all"} value={"all"}>{t('publications.filter.fieldOpt')}</option>
 					<option key={"journal"} value={"article-journal"}>{t('publications.filter.fieldOpt2')}</option>
 					<option key={"conference"} value={"paper-conference"}>{t('publications.filter.fieldOpt3')}</option>
@@ -36,7 +36,7 @@ export default function Filters (props) {
 			</div>
 			<div className="filter" id="filter_year">
 				<label htmlFor="year">{t('publications.filter.fieldTitle3')}</label>
-				<select id="year" name="year" onChange={(e)=>props.changeYear(e.target.value === "all" ? undefined: e.target.value)}>
+				<select id="year" name="year" value={props.year || "all"} onChange={(e)=>props.changeYear(e.target.value === "all" ? undefined: e.target.value)}>
 					<option key={"all"} value={"all"}>{t('publications.filter.fieldOpt')}</option>
 					{years.map(y=><option key={y} value={y}>{y}</option>)}
 				</select>
